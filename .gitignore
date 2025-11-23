@@ -1,0 +1,33 @@
+# Python & virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+*.env
+
+# Workspace output (generated files)
+workspace/
+
+# Test caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+Dist/
+*.egg-info/

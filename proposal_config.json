@@ -1,0 +1,41 @@
+{
+    "project_name": "[Client] Data Modernization PoC",
+    "customer_context": "Example: Client is migrating legacy data warehouse to Google Cloud to improve query performance and enable ML capabilities",
+    "sections": [
+        {
+            "id": "1",
+            "filename": "/01_executive_summary.md",
+            "task_instruction": "Write Executive Summary highlighting client's strategic goals and the value of Google Cloud modernization"
+        },
+        {
+            "id": "2",
+            "filename": "/02_business_requirements.md",
+            "task_instruction": "Write Understanding Business Requirements section addressing pain points like slow queries, technical debt, and scalability issues"
+        },
+        {
+            "id": "3",
+            "filename": "/03_architecture.md",
+            "task_instruction": "Write Proposed Solution (Architecture) section with detailed description of data flow and a Mermaid flowchart (graph LR) showing the complete architecture from client's current system through Cloud VPN/Interconnect, Dataflow, Cloud Storage, BigQuery, to Looker and BQML"
+        },
+        {
+            "id": "4",
+            "filename": "/04_scope_of_work.md",
+            "task_instruction": "Write Scope of Work section with: (A) Work Breakdown Structure (WBS) table with WBS ID, Task Name, Description, Duration, and Dependencies totaling ~20 man-days, (B) Mermaid Gantt chart showing 4 phases (Setup, Pipeline, Analytics, Delivery) with milestones, (C) RACI matrix defining CloudMile, Client IT, and Client Business responsibilities"
+        },
+        {
+            "id": "5",
+            "filename": "/05_assumptions.md",
+            "task_instruction": "Write Assumptions & Out of Scope section with: (A) Assumptions list (client access, data volume, network connectivity, GCP org), (B) Out of Scope activities (front-end dev, production deployment, end-user training, ongoing support, custom ML models)"
+        },
+        {
+            "id": "6",
+            "filename": "/06_success_criteria.md",
+            "task_instruction": "Write Success Criteria section with measurable goals (e.g., query performance improvement, data freshness, report generation frequency)"
+        },
+        {
+            "id": "7",
+            "filename": "/07_commercials.md",
+            "task_instruction": "Write Commercials section with Part A (Professional Services: man-days × rate) and Part B (Estimated Cloud Consumption: table with BigQuery, Cloud Storage, Dataflow, Pub/Sub monthly costs)"
+        }
+    ]
+}
